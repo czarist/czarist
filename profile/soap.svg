@@ -1,7 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" fill="none">
-  <title>SOAP API</title>
+  <title>SOAP API — XML messaging</title>
+  <defs>
+    <linearGradient id="soap-envelope" x1="46" y1="96" x2="210" y2="182" gradientUnits="userSpaceOnUse"><stop stop-color="#38BDF8"/><stop offset="1" stop-color="#2563EB"/></linearGradient>
+    <linearGradient id="soap-document" x1="80" y1="34" x2="172" y2="130" gradientUnits="userSpaceOnUse"><stop stop-color="#EFF9FF"/><stop offset="1" stop-color="#BAE6FD"/></linearGradient>
+  </defs>
   <rect width="256" height="256" rx="60" fill="#242938"/>
-  <rect x="40" y="43" width="176" height="118" rx="18" stroke="#64B5F6" stroke-width="10"/>
-  <text x="128" y="124" text-anchor="middle" fill="#64B5F6" font-family="Arial, sans-serif" font-size="64" font-weight="700">&lt;/&gt;</text>
-  <text x="128" y="212" text-anchor="middle" fill="#64B5F6" font-family="Arial, sans-serif" font-size="36" font-weight="700">SOAP</text>
+  <path d="M45 102 117 49a18 18 0 0 1 22 0l72 53v62a18 18 0 0 1-18 18H63a18 18 0 0 1-18-18Z" fill="#163D68" stroke="#60A5FA" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M80 35h65l31 31v81H80Z" fill="url(#soap-document)"/>
+  <path d="M145 35v31h31" fill="#7DD3FC"/>
+  <path d="m108 77-15 14 15 14m40-28 15 14-15 14m-14-33-12 39" stroke="#0369A1" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="m46 103 82 55 82-55v61a18 18 0 0 1-18 18H64a18 18 0 0 1-18-18Z" fill="url(#soap-envelope)"/>
+  <path d="m49 174 57-43m101 43-57-43" stroke="#93C5FD" stroke-width="4" stroke-linecap="round"/>
+  <path d="m47 103 81 55 81-55" stroke="#BAE6FD" stroke-width="5" stroke-linejoin="round"/>
+  <text x="128" y="225" text-anchor="middle" fill="#BAE6FD" font-family="Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="3">SOAP</text>
 </svg>
