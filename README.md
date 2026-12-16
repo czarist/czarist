@@ -3,7 +3,7 @@
 ### Software Engineer · Full-stack, backend-leaning · Brazil
 
 <p>
-  <img src="https://skillicons.dev/icons?i=php,java,go,rust,python,ts,js,html,css,sass,bash,powershell,laravel,wordpress,spring,maven,fastapi,nodejs,npm,postgres,mysql,sqlite,mongodb,redis,vue,nuxtjs,pinia,react,angular,reactivex,jquery,tailwind,vite,webpack,vitest,electron,linux,windows,nginx,docker,aws,azure,gcp,git,gitlab,githubactions,jenkins,md&theme=dark&perline=12" alt="Languages: PHP, Java, Go, Rust, Python, TypeScript, JavaScript, HTML, CSS, Sass, Bash, PowerShell. Backend and data: Laravel, WordPress, Spring Boot, Maven, FastAPI, Node.js, npm, PostgreSQL, MySQL, SQLite, MongoDB, Redis. Frontend: Vue, Nuxt, Pinia, React, Angular, RxJS, jQuery, Tailwind CSS, Vite, Webpack, Vitest, Electron. Infra and DevOps: Linux, Windows, Nginx, Docker, AWS, Azure, Google Cloud, Git, GitLab, GitHub Actions, Jenkins, Markdown" />
+  <img src="./profile/skills.svg" alt="Languages: PHP, Java, Go, Rust, Python, TypeScript, JavaScript, HTML, CSS, Sass, Bash, PowerShell. Backend and data: Laravel, WordPress, CodeIgniter, Drupal, PHPUnit, Spring Boot, Maven, FastAPI, Node.js, npm, PostgreSQL, MySQL, SQLite, MongoDB, Redis. Frontend: Vue, Nuxt, Pinia, React, Angular, RxJS, jQuery, Tailwind CSS, Bootstrap (CSS), Vite, Webpack, Vitest, Electron. Infra and DevOps: Linux, Windows, Nginx, Docker, AWS, Azure, Google Cloud, Git, GitLab, GitHub Actions, Jenkins, Markdown" />
 </p>
 
 ###### GITHUB ACTIVITY
