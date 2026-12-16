@@ -2,6 +2,10 @@
 
 ### Software Engineer · Full-stack, backend-leaning · Brazil
 
+<br>
+
+###### TECH STACK
+
 <p>
   <img src="./profile/skills.svg" alt="Languages: PHP, Java, Go, Rust, Python, TypeScript, JavaScript, HTML, CSS, Sass, Bash, PowerShell. Backend and data: Laravel, WordPress, CodeIgniter, Drupal, PHPUnit, JUnit, Spring Boot, Maven, FastAPI, Node.js, npm, SOAP, REST API, PostgreSQL, MySQL, SQL Server, SQLite, MongoDB, Redis. Frontend: Vue, Nuxt, Pinia, React, Angular, RxJS, jQuery, Tailwind CSS, Bootstrap (CSS), Vite, Webpack, Vitest, Electron. Infra and DevOps: Linux, Windows, Nginx, Docker, AWS, Azure, Google Cloud, Git, GitLab, GitHub Actions, Jenkins, Markdown" />
 </p>
