@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [".github/workflows/stats-card.yml", ".github/scripts/activity-card.mjs"]
+    paths: [".github/workflows/stats-card.yml", ".github/scripts/activity-card.mjs", ".github/scripts/contributions-card.mjs"]
 
 permissions:
   contents: write
@@ -27,9 +27,14 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           EXCLUDE_LANGS: HTML
 
+      - name: Generate contributions card
+        run: node .github/scripts/contributions-card.mjs "${{ github.repository_owner }}" profile/contributions.svg
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
       - name: Commit updated cards
         run: |
-          git add profile/activity.svg
+          git add profile/activity.svg profile/contributions.svg
           if git diff --cached --quiet; then
             echo "Cards are already up to date"
             exit 0
