@@ -1,4 +1,4 @@
-CodeIgniter, Drupal, JUnit and SQL Server: https://github.com/devicons/devicon
+CodeIgniter, Drupal, JUnit, SQL Server, Apple (iOS), Android, Vuetify, Next.js, Redux, React Router, NestJS, Express, Prisma, Angular Material, Django, Flask and pandas: https://github.com/devicons/devicon
 The MIT License (MIT)
 
 Copyright (c) 2015 konpa

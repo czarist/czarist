@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="788" height="121" viewBox="0 0 788 121" role="img" aria-labelledby="title desc">
+  <title id="title">Open source contributions</title>
+  <desc id="desc">UCSLabs/mailcraft: Three tests that can fail for reasons of their own. PR #3064, merged December 20, 2026. storytold/lightcraft: LR-EDIT-LENSBLUR: camera-like Lens Blur with AI subject focus and per-mask bokeh. PR #2661, merged November 11, 2026.</desc>
+  <rect width="788" height="195" rx="10" fill="#242938"/>
+  <style>text{font-family:"Segoe UI",Ubuntu,sans-serif;font-size:12px;fill:#94A3B8}.heading{font-size:14px;font-weight:600;fill:#E2E8F0}.accent{fill:#A78BFA}</style>
+  <text x="28" y="32" class="heading">Open source contributions</text>
+  <text x="760" y="32" text-anchor="end">2 merged pull requests</text>
+  <circle cx="33" cy="66" r="5" fill="#A78BFA"/>
+  <text x="48" y="70" class="heading">UCSLabs/mailcraft</text>
+  <text x="760" y="70" text-anchor="end" class="accent">PR #3064 ↗</text>
+  <text x="48" y="90" fill="#E2E8F0">Three tests that can fail for reasons of their own</text>
+  <text x="48" y="108">Merged · Dec 20, 2026</text>
+  <line x1="28" y1="121" x2="760" y2="121" stroke="#3B4261"/>
+  <circle cx="33" cy="140" r="5" fill="#A78BFA"/>
+  <text x="48" y="144" class="heading">storytold/lightcraft</text>
+  <text x="760" y="144" text-anchor="end" class="accent">PR #2661 ↗</text>
+  <text x="48" y="164" fill="#E2E8F0">LR-EDIT-LENSBLUR: camera-like Lens Blur with AI subject focus and per-mask bokeh</text>
+  <text x="48" y="182">Merged · Nov 11, 2026</text>
+</svg>
