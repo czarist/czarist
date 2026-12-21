@@ -7,7 +7,7 @@
 ###### TECH STACK
 
 <p>
-  <img src="./profile/skills.svg" alt="Languages: PHP, Java, Go, Rust, Python, TypeScript, JavaScript, HTML, CSS, Sass, Bash, PowerShell. Backend and data: Laravel, WordPress, CodeIgniter, Drupal, PHPUnit, JUnit, Spring Boot, Maven, FastAPI, Django, Flask, pandas, Node.js, NestJS, Express, Prisma, npm, SOAP, REST API, PostgreSQL, MySQL, SQL Server, SQLite, MongoDB, Redis. Frontend: Vue, Nuxt, Pinia, Vuetify, React, Next.js, Redux, React Router, Angular, Angular Material, RxJS, jQuery, Tailwind CSS, Bootstrap (CSS), Vite, Webpack, Vitest, Electron. Infra and DevOps: Linux, Windows, macOS, iOS, Android, Nginx, Docker, AWS, Azure, Google Cloud, Git, GitLab, GitHub Actions, Jenkins, Markdown" />
+  <img src="./profile/skills.svg" alt="Languages: PHP, Java, Go, Rust, Python, TypeScript, JavaScript, HTML, CSS, Sass, Bash, PowerShell. Backend and data: Laravel, WordPress, CodeIgniter, Drupal, PHPUnit, JUnit, Spring Boot, Maven, FastAPI, Django, Flask, pandas, Node.js, NestJS, Express, Prisma, npm, PostgreSQL, MySQL, MariaDB, SQL Server, SQLite, MongoDB, Redis. Frontend: Vue, Nuxt, Pinia, Vuetify, React, React Native, Next.js, Redux, React Router, Angular, RxJS, jQuery, Tailwind CSS, Bootstrap (CSS), Vite, Webpack, Vitest, Electron. Infra and DevOps: Markdown, Nginx, Linux, Windows, macOS, iOS, Android, Docker, Kubernetes, AWS, Azure, Google Cloud, Git, GitLab, GitHub Actions, Jenkins" />
 </p>
 
 ###### GITHUB ACTIVITY
