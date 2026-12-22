@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="56" height="56" viewBox="-22 -22 300 300" fill="none"><svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" fill="none">
+  <title>macOS</title>
+  <rect width="256" height="256" rx="60" fill="#242938"/>
+  <defs>
+    <linearGradient id="macos-blue" x1="40" y1="40" x2="140" y2="216" gradientUnits="userSpaceOnUse"><stop stop-color="#5AC8FA"/><stop offset="1" stop-color="#1479E8"/></linearGradient>
+    <clipPath id="macos-face"><rect x="36" y="36" width="184" height="184" rx="34"/></clipPath>
+  </defs>
+  <g clip-path="url(#macos-face)">
+    <rect x="36" y="36" width="184" height="184" fill="url(#macos-blue)"/>
+    <path d="M139 36h81v184h-91v-78h-23c2-36 14-72 33-106Z" fill="#DDF2FF"/>
+  </g>
+  <path d="M139 42c-18 30-28 63-31 97h23v75" stroke="#123D76" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M81 89v15m94-15v15" stroke="#123D76" stroke-width="8" stroke-linecap="round"/>
+  <path d="M73 157c26 29 76 29 108-2" stroke="#123D76" stroke-width="7" stroke-linecap="round"/>
+</svg></svg>
