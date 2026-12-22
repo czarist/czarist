@@ -7,7 +7,7 @@
 ###### TECH STACK
 
 <p>
-  <img src="./profile/skills.svg" alt="Languages: PHP, Java, Go, Rust, Python, TypeScript, JavaScript, HTML, CSS, Sass, Bash, PowerShell. Backend and data: Laravel, WordPress, CodeIgniter, Drupal, PHPUnit, JUnit, Spring Boot, Maven, FastAPI, Django, Flask, pandas, Node.js, NestJS, Express, Prisma, npm, PostgreSQL, MySQL, MariaDB, SQL Server, SQLite, MongoDB, Redis. Frontend: Vue, Nuxt, Pinia, Vuetify, React, React Native, Next.js, Redux, React Router, Angular, RxJS, jQuery, Tailwind CSS, Bootstrap (CSS), Vite, Webpack, Vitest, Electron. Infra and DevOps: Markdown, Nginx, Linux, Windows, macOS, iOS, Android, Docker, Kubernetes, AWS, Azure, Google Cloud, Git, GitLab, GitHub Actions, Jenkins" />
+  <img src="./profile/skills.svg" alt="Languages: PHP, Java, Go, Rust, Python, TypeScript, JavaScript, HTML, CSS, Sass, Bash, PowerShell. Backend and data: Laravel, Zend Framework, CakePHP, Yii Framework, Symfony, Fiber, Tauri, Quarkus, Dropwizard, Web2py, Fastify, AdonisJS, Phalcon, Lumen, WordPress, CodeIgniter, Drupal, PHPUnit, JUnit, Spring Boot, Maven, FastAPI, Django, Flask, pandas, Node.js, NestJS, Express, Prisma, npm, PostgreSQL, MySQL, MariaDB, SQL Server, SQLite, MongoDB, Redis. Frontend: Vue, Nuxt, Pinia, Vuetify, React, React Native, Next.js, Redux, React Router, Angular, RxJS, jQuery, Tailwind CSS, Bootstrap (CSS), Vite, Webpack, Vitest, Electron. Infra and DevOps: Markdown, Nginx, pfSense, Linux, Windows, macOS, iOS, Android, Docker, Kubernetes, AWS, Azure, Google Cloud, Git, GitLab, GitHub Actions, Jenkins" />
 </p>
 
 ###### GITHUB ACTIVITY
