@@ -1,4 +1,4 @@
-CodeIgniter, Drupal, JUnit, SQL Server, Apple (iOS), Android, Vuetify, Next.js, Redux, React Router, NestJS, Express, Prisma, Angular Material, Django, Flask, pandas and MariaDB, Zend Framework, CakePHP, Yii Framework, Symfony, pfSense, Fiber, Tauri, Quarkus, Dropwizard, Web2py, Fastify, AdonisJS, Phalcon, Lumen: https://github.com/devicons/devicon
+CodeIgniter, Drupal, JUnit, SQL Server, Apple (iOS), Android, Vuetify, Next.js, Redux, React Router, NestJS, Express, Prisma, Angular Material, Django, Flask, pandas and MariaDB, Zend Framework, CakePHP, Yii Framework, Symfony, pfSense, Fiber, Tauri, Quarkus, Dropwizard, Web2py, Fastify, AdonisJS, Composer, Lumen: https://github.com/devicons/devicon
 The MIT License (MIT)
 
 Copyright (c) 2015 konpa
