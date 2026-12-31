@@ -2,7 +2,9 @@
 
 ### Software Engineer · Full-stack, backend-leaning · Brazil
 
+
 <br>
+
 
 ###### TECH STACK
 
